@@ -6,7 +6,7 @@
         android:id="@+id/fragment_menu_main"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="@color/background_app">
+        android:background="@drawable/zx_bg">
 
         <!-- Zx landscape layout: left = version + Play, right = menu panel -->
         <androidx.constraintlayout.widget.Guideline
@@ -20,7 +20,8 @@
                 android:id="@+id/_background_display_view"
                 android:layout_width="0dp"
                 android:layout_height="0dp"
-                android:background="@color/background_bottom_bar"
+                android:background="@drawable/zx_card"
+                android:layout_margin="@dimen/_10sdp"
                 android:translationZ="-1dp"
                 app:layout_constraintStart_toStartOf="@id/zx_split_guideline"
                 app:layout_constraintEnd_toEndOf="parent"
